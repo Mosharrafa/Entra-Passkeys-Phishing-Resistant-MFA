@@ -94,7 +94,7 @@ The intended admin roles are Global Administrator and Hybrid Identity Administra
 
 Use an isolated tenant, authorized administrator access, appropriate Entra licensing, test identities, and compatible Windows/iOS devices. Inventory existing authentication methods, role assignments, Security Defaults, and recovery access before changing any controls.
 
-The [English technical report](TECHNICAL-REPORT.md) contains the complete design, procedural workflow, decisions, incident history and readiness register.
+The [Technical report](TECHNICAL-REPORT.md) contains the complete design, procedural workflow, decisions, incident history and readiness register.
 
 ## Workflow Documentation
 
@@ -239,7 +239,7 @@ This implementation demonstrates how identity teams can evaluate stronger authen
 
 ## Evidence & Documentation
 
-- [Detailed English technical report](TECHNICAL-REPORT.md)
+- [Detailed technical report](TECHNICAL-REPORT.md)
 - [All 49 sanitized screenshot records](EVIDENCE-INDEX.md)
 
 The screenshots are authentic portal captures cropped or permanently masked. Raw account data, tenant identifiers, request and credential identifiers, network information, secrets and QR codes are not included. Public authenticator model AAGUIDs are not user-specific identifiers. The selection includes pre-save configuration and review captures; do not treat them as post-save verification. Review sanitized files before external publication.
